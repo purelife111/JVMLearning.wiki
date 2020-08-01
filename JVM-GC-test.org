@@ -1,5 +1,5 @@
-<pre><code>
-</code></pre>package JVMTest;
+
+package JVMTest;
 
 import java.util.ArrayList;
 import java.util.List;
